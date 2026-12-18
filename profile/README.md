@@ -1,15 +1,15 @@
 # LocalNexus
 
-**Control center for local PHP web development environments.**
-*Kontrollzentrum für lokale PHP-Webentwicklungsumgebungen.*
+**The layer above your PHP stack.**
+*Die Schicht über deinem PHP-Stack.*
 
 ---
 
 ## English
 
-LocalNexus sits above the local stack you already use — WampServer, Laragon,
-XAMPP or Docker — and gives you a single place to see what is running, what is
-not, and why.
+LocalNexus doesn't replace WampServer, Laragon, XAMPP or Docker. It sits on
+top, lets you run them from one place and tells you why something isn't
+working.
 
 When Apache refuses to start, the useful answer is not "service failed to
 start." It is which config line, which port, which process is holding it.
@@ -17,32 +17,34 @@ That is what LocalNexus is built to tell you.
 
 **What it does**
 
-- Detects and manages your installed local stacks side by side, without
-  replacing them
-- Diagnoses service and configuration failures with the actual cause, not a
-  generic error
-- Keeps project, host and certificate setup consistent across environments
-- Runs entirely on your machine — no cloud account, no telemetry requirement
+- Works with the stack you already have — WampServer, Laragon, XAMPP or
+  Docker — instead of bringing its own
+- Handles everyday tasks such as local domains, certificates, services and
+  backups in one place
+- Its built-in assistant, NexusMind, explains from a local knowledge base why
+  something isn't working, and changes nothing without your consent
+- Runs on your machine — no cloud required, nothing sent home
 
-**Who it is for**
+**Who it is meant for**
 
-Freelancers and small web agencies running several client projects on one
-machine, who lose hours to environment problems that have nothing to do with
-the code they were hired to write.
+PHP and WordPress developers, from newcomers who simply want a local setup
+that works to freelancers and small agencies looking after several projects,
+who lose time on configuration and troubleshooting.
 
-**Status**
+**Where it stands**
 
-In active development. Not yet publicly released. It runs on Windows today and
-is designed to become independent of the operating system. This organization
-is the home of the project's public repositories as they are opened.
+In development, not yet available. It runs on Windows today and is designed
+to become independent of the operating system.
+
+Questions, ideas, criticism? Write to me! info@localnexus.dev
 
 ---
 
 ## Deutsch
 
-LocalNexus legt sich über den lokalen Stack, den du ohnehin benutzt —
-WampServer, Laragon, XAMPP oder Docker — und gibt dir eine Stelle, an der du
-siehst, was läuft, was nicht läuft und warum.
+LocalNexus ersetzt WampServer, Laragon, XAMPP oder Docker nicht. Es sitzt
+darüber, macht sie an einer Stelle bedienbar und sagt dir, warum etwas nicht
+läuft.
 
 Wenn Apache nicht startet, hilft „Dienst konnte nicht gestartet werden" nicht
 weiter. Hilfreich ist: welche Konfigurationszeile, welcher Port, welcher
@@ -50,35 +52,35 @@ Prozess blockiert. Genau dafür ist LocalNexus gebaut.
 
 **Was es tut**
 
-- Erkennt und verwaltet die installierten lokalen Stacks nebeneinander, ohne
-  sie zu ersetzen
-- Diagnostiziert Dienst- und Konfigurationsfehler mit der tatsächlichen
-  Ursache statt mit einer generischen Meldung
-- Hält Projekt-, Host- und Zertifikatseinrichtung über Umgebungen hinweg
-  konsistent
-- Läuft vollständig lokal — kein Cloud-Konto, keine Telemetriepflicht
+- Arbeitet mit dem Stack, den du schon hast — WampServer, Laragon, XAMPP oder
+  Docker —, statt einen eigenen mitzubringen
+- Erledigt häufige Handgriffe wie lokale Adressen, Zertifikate, Dienste und
+  Sicherungen an einer Stelle
+- Die eingebaute Hilfe NexusMind erklärt aus einer lokalen Wissensbasis, warum
+  etwas nicht läuft, und ändert nichts ohne deine Zustimmung
+- Läuft auf deinem Rechner — keine Cloud nötig, nichts geht nach Hause
 
-**Für wen**
+**Für wen es gedacht ist**
 
-Freelancer und kleine Webagenturen, die mehrere Kundenprojekte auf einem
-Rechner betreiben und Stunden an Umgebungsproblemen verlieren, die mit dem
-eigentlichen Auftrag nichts zu tun haben.
+Für PHP- und WordPress-Entwickler, vom Einsteiger, der einfach eine lokale
+Umgebung will, die funktioniert, bis zu Freelancern und kleinen Agenturen mit
+mehreren Projekten, die Zeit mit Konfiguration und Fehlersuche verlieren.
 
-**Stand**
+**Wo es steht**
 
-In aktiver Entwicklung, noch nicht veröffentlicht. LocalNexus läuft heute unter
-Windows und ist auf Unabhängigkeit vom Betriebssystem angelegt. Diese
-Organisation ist der Ort für die öffentlichen Repositories des Projekts, sobald
-sie geöffnet werden.
+In Entwicklung, noch nicht erhältlich. LocalNexus läuft heute unter Windows
+und ist auf Unabhängigkeit vom Betriebssystem angelegt.
+
+Fragen, Anregungen, Kritik? Schreib mir! info@localnexus.dev
 
 ---
 
 ## Naming
 
 This organization belongs to the LocalNexus project by Frank-Peter Dierich
-(localnexus.dev). It is not affiliated with other projects using a similar
-name.
+(localnexus.dev), developed in Germany. It is not affiliated with other
+projects using a similar name.
 
 *Diese Organisation gehört zum LocalNexus-Projekt von Frank-Peter Dierich
-(localnexus.dev). Sie steht in keiner Verbindung zu anderen Projekten mit
-ähnlichem Namen.*
+(localnexus.dev), entwickelt in Deutschland. Sie steht in keiner Verbindung zu
+anderen Projekten mit ähnlichem Namen.*
