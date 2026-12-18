@@ -1,7 +1,7 @@
 # LocalNexus
 
-**Control center for local PHP web development environments on Windows.**
-*Kontrollzentrum für lokale PHP-Entwicklungsumgebungen unter Windows.*
+**Control center for local PHP web development environments.**
+*Kontrollzentrum für lokale PHP-Webentwicklungsumgebungen.*
 
 ---
 
@@ -27,13 +27,14 @@ That is what LocalNexus is built to tell you.
 **Who it is for**
 
 Freelancers and small web agencies running several client projects on one
-Windows machine, who lose hours to environment problems that have nothing to
-do with the code they were hired to write.
+machine, who lose hours to environment problems that have nothing to do with
+the code they were hired to write.
 
 **Status**
 
-In active development. Not yet publicly released. This organization is the
-home of the project's public repositories as they are opened.
+In active development. Not yet publicly released. It runs on Windows today and
+is designed to become independent of the operating system. This organization
+is the home of the project's public repositories as they are opened.
 
 ---
 
@@ -60,13 +61,15 @@ Prozess blockiert. Genau dafür ist LocalNexus gebaut.
 **Für wen**
 
 Freelancer und kleine Webagenturen, die mehrere Kundenprojekte auf einem
-Windows-Rechner betreiben und Stunden an Umgebungsproblemen verlieren, die
-mit dem eigentlichen Auftrag nichts zu tun haben.
+Rechner betreiben und Stunden an Umgebungsproblemen verlieren, die mit dem
+eigentlichen Auftrag nichts zu tun haben.
 
 **Stand**
 
-In aktiver Entwicklung, noch nicht veröffentlicht. Diese Organisation ist der
-Ort für die öffentlichen Repositories des Projekts, sobald sie geöffnet werden.
+In aktiver Entwicklung, noch nicht veröffentlicht. LocalNexus läuft heute unter
+Windows und ist auf Unabhängigkeit vom Betriebssystem angelegt. Diese
+Organisation ist der Ort für die öffentlichen Repositories des Projekts, sobald
+sie geöffnet werden.
 
 ---
 
